@@ -6,9 +6,16 @@ To clarify the definitions/meanings of the features that are included in the com
 
 The number of stars on the primary github (or other) source code repository.
 
-## Docker Pulls
+## Docker Hub Pulls
 
-The number of docker pulls on the primary docker image repository.
+The number of pulls of the project's image on [Docker Hub](https://hub.docker.com).
+Calibre and Calibre Web have no official image, so the community [LinuxServer.io](https://www.linuxserver.io) images are counted.
+
+## GHCR Downloads
+
+The number of downloads of the project's image on the [GitHub Container Registry](https://ghcr.io) (ghcr.io).
+GitHub has no public API for this number, so it comes from [ghcr-badge](https://github.com/eliasbenb/ghcr-badge), which reads it from the package page.
+The two registries are shown in separate rows instead of a sum because they count pulls in different ways.
 
 ## Contributors
 

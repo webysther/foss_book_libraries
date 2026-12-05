@@ -34,6 +34,10 @@ This project aims to track and compare the feature set between the many differen
 
 - Calibre unlikely to be implemented fuzzy search: [Bug #2139316](https://bugs.launchpad.net/calibre/+bug/2139316)
 - Komga iOS App is a third party app called Komic with paid features.
+- Calibre Web and Calibre Web Automated Android/iOS apps are the third party [Calibre Web Companion](https://github.com/doen1el/calibre-web-companion).
+- Calibre Web Automated has had no maintainer activity since October 2026: [Issue 1310](https://github.com/crocodilestick/Calibre-Web-Automated/issues/1310).
+- Stump mobile app is still in beta and is planned as a one-time purchase: [Mobile FAQ](https://www.stumpapp.dev/docs/apps/mobile/faq).
+- BookOrbit server is AGPL and free, but the official iOS/Android apps are closed source and sell a Premium tier: [App Store](https://apps.apple.com/us/app/bookorbit-the-official-app/id6811807346).
 
 ## Score Methodology; or how to got ⭐
 

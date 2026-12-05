@@ -17,6 +17,7 @@ from generate_table import (
     generate_badge_row,
     generate_license_row,
     generate_docker_row,
+    generate_ghcr_row,
     generate_default_row,
     generate_comparison_table,
     validate_projects_json,
@@ -324,7 +325,7 @@ class TestGenerateDockerRow(unittest.TestCase):
 
         result = generate_docker_row(projects)
 
-        self.assertIn("| [Docker Pulls](features.md#docker-pulls)", result)
+        self.assertIn("| [Docker Hub Pulls](features.md#docker-hub-pulls)", result)
         self.assertIn("docker/pulls/user/test", result)
 
     def test_custom_docker_repo(self):
@@ -336,55 +337,78 @@ class TestGenerateDockerRow(unittest.TestCase):
         self.assertIn("docker/pulls/hub/test", result)
         self.assertNotIn("docker/pulls/user/test", result)
 
-    def test_custom_docker_badge(self):
-        """Test docker row with a complete badge URL for non Docker Hub registries."""
-        projects = [
-            {
-                "name": "Test",
-                "repo": "user/test",
-                "docker_badge_custom": "https://img.shields.io/badge/pulls-1K-blue",
-            }
-        ]
+    def test_no_docker_hub_image(self):
+        """Test docker_custom "x" marks a project without a Docker Hub image."""
+        for value in ("x", "X", " x "):
+            projects = [{"name": "Test", "repo": "user/test", "docker_custom": value}]
 
-        result = generate_docker_row(projects)
+            result = generate_docker_row(projects)
 
-        self.assertIn("![?](https://img.shields.io/badge/pulls-1K-blue)", result)
-        self.assertNotIn("docker/pulls", result)
-
-    def test_custom_badge_takes_precedence_over_custom_repo(self):
-        """Test that docker_badge_custom wins when both custom keys are present."""
-        projects = [
-            {
-                "name": "Test",
-                "repo": "user/test",
-                "docker_custom": "hub/test",
-                "docker_badge_custom": "https://img.shields.io/badge/pulls-1K-blue",
-            }
-        ]
-
-        result = generate_docker_row(projects)
-
-        self.assertIn("badge/pulls-1K-blue", result)
-        self.assertNotIn("docker/pulls/hub/test", result)
+            self.assertIn("| ❌ ", result)
+            self.assertNotIn("docker/pulls", result)
 
     def test_mixed_docker_sources(self):
-        """Test docker row with a mix of standard, custom repo and custom badge."""
+        """Test docker row with a mix of default repo, custom repo and no image."""
         projects = [
             {"name": "App1", "repo": "user/app1"},
             {"name": "App2", "repo": "user/app2", "docker_custom": "hub/app2"},
-            {
-                "name": "App3",
-                "repo": "user/app3",
-                "docker_badge_custom": "https://img.shields.io/badge/pulls-2K-blue",
-            },
+            {"name": "App3", "repo": "user/app3", "docker_custom": "x"},
         ]
 
         result = generate_docker_row(projects)
 
         self.assertIn("docker/pulls/user/app1", result)
         self.assertIn("docker/pulls/hub/app2", result)
-        self.assertIn("badge/pulls-2K-blue", result)
+        self.assertNotIn("docker/pulls/user/app3", result)
+        self.assertEqual(result.count("❌"), 1)
         self.assertEqual(result.count("|"), 5)
+
+
+class TestGenerateGhcrRow(unittest.TestCase):
+    """Test cases for the generate_ghcr_row function."""
+
+    def test_ghcr_badge(self):
+        """Test GHCR row builds the shields dynamic badge with an encoded API URL."""
+        projects = [
+            {
+                "name": "BookOrbit",
+                "repo": "bookorbit/bookorbit",
+                "ghcr_custom": "bookorbit/bookorbit/bookorbit",
+            }
+        ]
+
+        result = generate_ghcr_row(projects)
+
+        self.assertIn("| [GHCR Downloads](features.md#ghcr-downloads)", result)
+        self.assertIn(
+            "![?](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2F"
+            "ghcr-badge.elias.eu.org%2Fapi%2Fbookorbit%2Fbookorbit%2Fbookorbit"
+            "&query=downloadCount&label=%20)",
+            result,
+        )
+
+    def test_without_ghcr(self):
+        """Test projects without ghcr_custom render a cross."""
+        projects = [{"name": "Test", "repo": "user/test"}]
+
+        result = generate_ghcr_row(projects)
+
+        self.assertIn("| ❌ ", result)
+        self.assertNotIn("ghcr-badge", result)
+
+    def test_mixed_ghcr_sources(self):
+        """Test GHCR row with and without ghcr_custom."""
+        projects = [
+            {"name": "App1", "repo": "user/app1", "ghcr_custom": "user/app1/app1"},
+            {"name": "App2", "repo": "user/app2"},
+        ]
+
+        result = generate_ghcr_row(projects)
+
+        self.assertIn("api%2Fuser%2Fapp1%2Fapp1", result)
+        self.assertEqual(result.count("❌"), 1)
+        self.assertEqual(result.count("|"), 4)
+        self.assertTrue(result.endswith("|\n"))
 
 
 class TestGenerateDefaultRow(unittest.TestCase):
@@ -809,7 +833,7 @@ class TestValidateProjectsJson(unittest.TestCase):
                     "logo_alt": "App1 Logo",
                     "license_custom": "Custom",
                     "docker_custom": "hub/app1",
-                    "docker_badge_custom": "https://img.shields.io/badge/pulls-1K-blue",
+                    "ghcr_custom": "user/app1/app1",
                 }
             ],
             "features": [],

@@ -5,6 +5,9 @@ This script reads projects.json and readme.tpl to create the comparison table.
 """
 
 import json
+from urllib.parse import quote
+
+GHCR_BADGE_API = "https://ghcr-badge.elias.eu.org/api/"
 
 
 def score_to_emoji(score):
@@ -172,27 +175,54 @@ def generate_license_row(projects):
     return row
 
 def generate_docker_row(projects):
-    """Generate docker row."""
-    row = "| [Docker Pulls](features.md#docker-pulls) "
+    """
+    Generate the Docker Hub pulls row.
+
+    Uses `docker_custom` as the Docker Hub repo (defaults to `repo`).
+    A `docker_custom` of "x" means the project has no Docker Hub image.
+    """
+    row = "| [Docker Hub Pulls](features.md#docker-hub-pulls) "
 
     for project in projects:
-        if "docker_badge_custom" in project:
-            # Projects that publish only outside Docker Hub (e.g. ghcr.io) have no
-            # docker/pulls endpoint, so they supply a complete badge URL instead.
-            badge = f"![?]({project['docker_badge_custom']})"
-            row += f"| {badge} "
+        repo = project.get("docker_custom", project["repo"])
+
+        if str(repo).strip().lower() == "x":
+            row += "| ❌ "
             continue
 
-        if "docker_custom" in project:
-            repo = project["docker_custom"]
-        else:
-            repo = project["repo"]
-        
         badge = f"![?](https://img.shields.io/docker/pulls/{repo}?label=%20)"
         row += f"| {badge} "
 
     row += "|\n"
     return row
+
+
+def generate_ghcr_row(projects):
+    """
+    Generate the GitHub Container Registry (ghcr.io) downloads row.
+
+    Uses `ghcr_custom` in the form "owner/repo/package". GitHub has no public
+    API for package download counts, so the count comes from ghcr-badge, which
+    reads the package page, rendered through a shields.io dynamic JSON badge.
+    Projects without `ghcr_custom` render ❌.
+    """
+    row = "| [GHCR Downloads](features.md#ghcr-downloads) "
+
+    for project in projects:
+        if "ghcr_custom" not in project:
+            row += "| ❌ "
+            continue
+
+        api_url = quote(GHCR_BADGE_API + project["ghcr_custom"], safe="")
+        badge = (
+            f"![?](https://img.shields.io/badge/dynamic/json?url={api_url}"
+            "&query=downloadCount&label=%20)"
+        )
+        row += f"| {badge} "
+
+    row += "|\n"
+    return row
+
 
 def generate_default_row(feature, projects):
     """
@@ -273,6 +303,9 @@ def generate_comparison_table(data):
             case "generate_docker_row":
                 table += generate_docker_row(projects)
 
+            case "generate_ghcr_row":
+                table += generate_ghcr_row(projects)
+
             case _:
                 # Use default conversion for unknown or null processors
                 table += generate_default_row(feature, projects)
@@ -300,7 +333,7 @@ def validate_projects_json(data):
 
     # Check for undocumented keys
     # Build standard keys (fields that don't need to be in features)
-    standard_keys = {"name", "repo", "branch", "logo_url", "logo_alt", "license_custom", "docker_custom", "docker_badge_custom"}
+    standard_keys = {"name", "repo", "branch", "logo_url", "logo_alt", "license_custom", "docker_custom", "ghcr_custom"}
 
     # Build feature keys from features array
     feature_keys = set()

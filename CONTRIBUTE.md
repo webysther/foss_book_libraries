@@ -48,10 +48,11 @@ Each project requires these **mandatory fields**:
 **Optional standard fields**:
 - `branch`: Branch name (defaults to "master" for badges)
 - `license_custom`: Custom license text (overrides GitHub badge)
-- `docker_custom`: Docker Hub repo for the pulls badge (defaults to `repo`)
-- `docker_badge_custom`: Complete badge URL for the Docker Pulls row. Use only when the project
-  publishes outside Docker Hub (e.g. `ghcr.io`), where no `docker/pulls` endpoint exists.
-  Takes precedence over `docker_custom`.
+- `docker_custom`: Docker Hub repo for the Docker Hub Pulls row (defaults to `repo`).
+  Use `"x"` when the project has no Docker Hub image.
+- `ghcr_custom`: GitHub Container Registry package for the GHCR Downloads row, as
+  `owner/repo/package` (the path of `https://github.com/<owner>/<repo>/pkgs/container/<package>`).
+  Leave it out when the project does not publish to `ghcr.io` (renders ❌).
 
 **Feature fields**: Any feature defined in the features array can be added as:
 - `feature_name`: Value indicating the quality of the feature on a scale of 1-10 ("x" means the feature doesn't exist, and prepending 'wip-' means feature is a work in process)
@@ -91,6 +92,8 @@ Each feature defines a row in the comparison table:
 - `generate_logo_row`: Special processor for logo display
 - `generate_badge_row`: GitHub badge generation (requires badge_template, use_lowercase, use_branch)
 - `generate_license_row`: License badge handling
+- `generate_docker_row`: Docker Hub pulls badge (uses `docker_custom`)
+- `generate_ghcr_row`: ghcr.io downloads badge (uses `ghcr_custom`)
 - `generate_default_row` (or null): Score-based row with emoji conversion
 
 ### Score Value Conversion
