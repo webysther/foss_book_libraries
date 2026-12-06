@@ -131,7 +131,7 @@ TBA when one application passes level 1.
 > [!CAUTION]
 > Please review the data carefully. GitHub stars and other popularity signals can be manipulated, so treat rankings and perceived traction as potentially unreliable and prioritize verifiable features and documentation.
 
-<img src="https://raw.githubusercontent.com/webysther/foss_book_libraries/refs/heads/main/assets/stars/20260404.png" alt="Star History April of 2026"/>
+<img src="https://raw.githubusercontent.com/webysther/foss_book_libraries/refs/heads/main/assets/stars/20261206.png" alt="Star History December of 2026"/>
 
 > Sources: 
 > - [Start history](https://star-history.com)
