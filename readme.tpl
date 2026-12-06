@@ -38,6 +38,24 @@ This project aims to track and compare the feature set between the many differen
 - Calibre Web Automated has had no maintainer activity since October 2026: [Issue 1310](https://github.com/crocodilestick/Calibre-Web-Automated/issues/1310).
 - Stump mobile app is still in beta and is planned as a one-time purchase: [Mobile FAQ](https://www.stumpapp.dev/docs/apps/mobile/faq).
 - BookOrbit server is AGPL and free, but the official iOS/Android apps are closed source and sell a Premium tier: [App Store](https://apps.apple.com/us/app/bookorbit-the-official-app/id6811807346).
+- BookOrbit entry was submitted and self-scored by its own developer: [PR 2](https://github.com/webysther/foss_book_libraries/pull/2).
+
+> [!CAUTION]
+> **BookOrbit transparency concerns.** Verified from public sources:
+>
+> - BookOrbit is developed by the original BookLore developer. This was not disclosed when BookOrbit was launched (May 2026).
+>   It was only acknowledged after a community member exposed it, and BookLore was later put in maintenance mode pointing to
+>   BookOrbit as its "official successor": [commit](https://github.com/booklore-app/booklore/commit/054e444bff550f86916735e533b09cd827264842).
+> - The AGPL server refuses about 45 API routes (notebook, journal, reading statistics, dashboard widgets, annotation colors, smart scopes, etc.)
+>   to any client except the closed source, paid official apps, using hard-coded app attestation that is "deliberately not configurable":
+>   [policy](https://github.com/bookorbit/bookorbit/blob/48148657b81194c82f5368d5b78a68339d5014cb/server/src/modules/app-attest/app-attest.policy.ts),
+>   [route list](https://github.com/bookorbit/bookorbit/blob/48148657b81194c82f5368d5b78a68339d5014cb/server/test/app-attest-enforcement.e2e-spec.ts).
+>   An open source third party Android client was discontinued because of it: [deranjer/bookorbit-android](https://github.com/deranjer/bookorbit-android).
+> - The BookLore Open Collective still accepts donations while BookLore is in maintenance mode, and in November 2026 it reimbursed
+>   an Anthropic subscription: [Open Collective](https://opencollective.com/booklore).
+>
+> Allegations that could not be independently verified (sock puppet accounts, astroturfing, silencing critics on Reddit, undisclosed
+> use of donations) are collected in [B00kOrbit/BookOrbit](https://github.com/B00kOrbit/BookOrbit). Judge for yourself.
 
 ## Score Methodology; or how to got ⭐
 

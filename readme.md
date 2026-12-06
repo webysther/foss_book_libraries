@@ -36,17 +36,17 @@ This project aims to track and compare the feature set between the many differen
 | [Demo](features.md#demo) | ❌ | ❌ | [⭐](https://komga.org/docs/introduction/#demo) | [⭐](https://www.kavitareader.com/) | ❌ | ❌ | ❌ | [⭐](https://demo.bookorbit.app/magic?token=2d92cb900e184cf0eb8b11f72cffc6011673d1016e1b300d750eb3d76abc1572) |
 | [Freeness](features.md#freeness) | ⭐ | ⭐ | ⭐ | [💰](https://wiki.kavitareader.com/kavita+/) | ⭐ | ⭐ | ⭐ | [💰](https://apps.apple.com/us/app/bookorbit-the-official-app/id6811807346) |
 | [Mobile Upload](features.md#mobile-upload) | ❌ | ✅ | [❌](https://github.com/gotson/komga/discussions/2211#discussioncomment-15648300) | [💀](https://github.com/Kareadita/Kavita/discussions/4404) | ❌ | ✅ | ❌ | ✅ |
-| [Web App](features.md#web-app) | ✅ | ⭐ | ⭐ | ⭐ | [⭐](https://www.stumpapp.dev/docs/apps/web/readers) | ⭐ | ⭐ | ⭐ |
+| [Web App](features.md#web-app) | [⭐](https://manual.calibre-ebook.com/server.html) | ⭐ | ⭐ | ⭐ | [⭐](https://www.stumpapp.dev/docs/apps/web/readers) | ⭐ | ⭐ | ⭐ |
 | [Android App](features.md#android-app) | ❌ | [✅](https://github.com/doen1el/calibre-web-companion) | [✅](https://komga.org/docs/guides/opds) | ❌ | [🚧](https://www.stumpapp.dev/docs/apps/mobile) | [✅](https://github.com/doen1el/calibre-web-companion) | [❌](https://github.com/grimmory-tools/grimmory/issues/364#issuecomment-4189802968) | [⭐](https://play.google.com/store/apps/details?id=app.bookorbit.reader) |
 | [iOS App](features.md#ios-app) | ❌ | [✅](https://apps.apple.com/us/app/calibre-web-companion/id6836500792) | [✅](https://komga.org/docs/guides/opds) | ❌ | [🚧](https://www.stumpapp.dev/docs/apps/mobile) | [✅](https://apps.apple.com/us/app/calibre-web-companion/id6836500792) | [❌](https://github.com/orgs/grimmory-tools/discussions/1417) | [⭐](https://apps.apple.com/us/app/bookorbit-the-official-app/id6811807346) |
-| [Desktop App](features.md#desktop-app) | ⭐ | ❌ | [⭐](https://komga.org/docs/installation/desktop/) | ❌ | [🚧](https://www.stumpapp.dev/docs/apps/desktop) | ❌ | ❌ | ❌ |
+| [Desktop App](features.md#desktop-app) | ⭐ | ❌ | [✅](https://komga.org/docs/installation/desktop/) | ❌ | [🚧](https://www.stumpapp.dev/docs/apps/desktop) | ❌ | ❌ | ❌ |
 | [Annotations](features.md#annotations) | ✅ | ❌ | [❌](https://github.com/gotson/komga/discussions/2211#discussioncomment-15648300) | [✅](https://wiki.kavitareader.com/guides/readers/epub/#annotationshighlights) | [✅](https://www.stumpapp.dev/docs/apps/web/readers) | ❌ | [✅](https://grimmory.org/docs/notebook/) | [✅](https://bookorbit.app/annotations) |
 | [OPDS Support](features.md#opds-support) | [⭐](https://manual.calibre-ebook.com/server.html#reading-comics-in-opds-applications) | ✅ | [⭐](https://komga.org/docs/guides/opds) | [✅](https://github.com/Kareadita/Kavita/discussions/4404#discussioncomment-15661807) | [⭐](https://www.stumpapp.dev/docs/guides/features/opds) | ✅ | [✅](https://grimmory.org/docs/integration/opds/) | [✅](https://bookorbit.app/opds) |
 | [Reading Progress Sync](features.md#reading-progress-sync) | [✅](https://manual.calibre-ebook.com/server.html#syncing-reading-progress-with-koreader) | ✅ | [✅](https://komga.org/docs/guides/koreader/) | [✅](https://wiki.kavitareader.com/guides/3rdparty/koreader/) | [✅](https://www.stumpapp.dev/docs/guides/integrations/koreader) | ✅ | [✅](https://grimmory.org/docs/integration/koreader/) | [✅](https://bookorbit.app/koreader-plugin) |
 | [Existing Folders](features.md#existing-folders) | ❌ | ❌ | [❌](https://github.com/gotson/komga/discussions/2211#discussioncomment-15648300) | [✅](https://github.com/Kareadita/Kavita/discussions/4404) | [✅](https://github.com/stumpapp/stump/discussions/919#discussioncomment-15651011) | ❌ | ❌ | ✅ |
 | [Shelfs](features.md#shelfs) | ✅ | ✅ | [✅](https://github.com/gotson/komga/discussions/2211#discussioncomment-15648300) | [✅](https://github.com/Kareadita/Kavita/discussions/4404) | [❌](https://www.stumpapp.dev/docs/guides/features/reading-list) | ✅ | [✅](https://grimmory.org/docs/shelf/) | ✅ |
 | [Sharing](features.md#sharing) | ✅ | ✅ | [✅](https://github.com/gotson/komga/discussions/2211#discussioncomment-15648300) | [✅](https://github.com/Kareadita/Kavita/discussions/4404) | [✅](https://www.stumpapp.dev/docs/guides/features/email) | ✅ | [✅](https://grimmory.org/docs/email-setup/) | ✅ |
-| [Search](features.md#search) | ⭐ | ⭐ | [⭐](https://github.com/gotson/komga/discussions/2211#discussioncomment-15648300) | ✅ | [✅](https://github.com/stumpapp/stump/discussions/919#discussioncomment-15651011) | ⭐ | ⭐ | ✅8️⃣ |
+| [Search](features.md#search) | ⭐ | ⭐ | [⭐](https://github.com/gotson/komga/discussions/2211#discussioncomment-15648300) | ✅ | [✅](https://github.com/stumpapp/stump/discussions/919#discussioncomment-15651011) | ⭐ | [✅8️⃣](https://grimmory.org/docs/magic-shelf/) | ✅8️⃣ |
 | [Full Text Search](features.md#full-text-search) | [✅8️⃣](https://bugs.launchpad.net/calibre/+bug/2139316) | [🚧](https://github.com/janeczku/calibre-web/pull/3531) | [✅](https://komga.org/docs/guides/search/) | ❌ | [❌](https://github.com/stumpapp/stump/discussions/919#discussioncomment-15651011) | [🚧](https://github.com/crocodilestick/Calibre-Web-Automated/pull/936) | ❌ | ❌ |
 | [Duplicate Handling](features.md#duplicate-handling) | ⭐ | ✅ | [✅](https://komga.org/docs/guides/duplicate-files/) | [✅](https://github.com/Kareadita/Kavita/discussions/4404) | [✅](https://www.stumpapp.dev/docs/guides/fundamentals/scanner) | [⭐](https://github.com/crocodilestick/Calibre-Web-Automated#smart-duplicate-detection-system--management-) | [⭐](https://grimmory.org/docs/library/duplicate-detection/) | [⭐](https://bookorbit.app/book-editions/) |
 | [User Defined Tags](features.md#user-defined-tags) | ⭐ | ✅ | [✅](https://github.com/gotson/komga/discussions/2211#discussioncomment-15648300) | [✅](https://wiki.kavitareader.com/guides/admin-settings/libraries/) | [✅](https://github.com/stumpapp/stump/discussions/919#discussioncomment-15651011) | ✅ | ✅ | ✅ |
@@ -69,6 +69,24 @@ This project aims to track and compare the feature set between the many differen
 - Calibre Web Automated has had no maintainer activity since October 2026: [Issue 1310](https://github.com/crocodilestick/Calibre-Web-Automated/issues/1310).
 - Stump mobile app is still in beta and is planned as a one-time purchase: [Mobile FAQ](https://www.stumpapp.dev/docs/apps/mobile/faq).
 - BookOrbit server is AGPL and free, but the official iOS/Android apps are closed source and sell a Premium tier: [App Store](https://apps.apple.com/us/app/bookorbit-the-official-app/id6811807346).
+- BookOrbit entry was submitted and self-scored by its own developer: [PR 2](https://github.com/webysther/foss_book_libraries/pull/2).
+
+> [!CAUTION]
+> **BookOrbit transparency concerns.** Verified from public sources:
+>
+> - BookOrbit is developed by the original BookLore developer. This was not disclosed when BookOrbit was launched (May 2026).
+>   It was only acknowledged after a community member exposed it, and BookLore was later put in maintenance mode pointing to
+>   BookOrbit as its "official successor": [commit](https://github.com/booklore-app/booklore/commit/054e444bff550f86916735e533b09cd827264842).
+> - The AGPL server refuses about 45 API routes (notebook, journal, reading statistics, dashboard widgets, annotation colors, smart scopes, etc.)
+>   to any client except the closed source, paid official apps, using hard-coded app attestation that is "deliberately not configurable":
+>   [policy](https://github.com/bookorbit/bookorbit/blob/48148657b81194c82f5368d5b78a68339d5014cb/server/src/modules/app-attest/app-attest.policy.ts),
+>   [route list](https://github.com/bookorbit/bookorbit/blob/48148657b81194c82f5368d5b78a68339d5014cb/server/test/app-attest-enforcement.e2e-spec.ts).
+>   An open source third party Android client was discontinued because of it: [deranjer/bookorbit-android](https://github.com/deranjer/bookorbit-android).
+> - The BookLore Open Collective still accepts donations while BookLore is in maintenance mode, and in November 2026 it reimbursed
+>   an Anthropic subscription: [Open Collective](https://opencollective.com/booklore).
+>
+> Allegations that could not be independently verified (sock puppet accounts, astroturfing, silencing critics on Reddit, undisclosed
+> use of donations) are collected in [B00kOrbit/BookOrbit](https://github.com/B00kOrbit/BookOrbit). Judge for yourself.
 
 ## Score Methodology; or how to got ⭐
 
