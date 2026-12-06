@@ -5,6 +5,7 @@ This script reads projects.json and readme.tpl to create the comparison table.
 """
 
 import json
+from html import escape
 from urllib.parse import quote
 
 GHCR_BADGE_API = "https://ghcr-badge.elias.eu.org/api/"
@@ -112,8 +113,8 @@ def generate_logo_row(projects):
     row = "| Logo "
 
     for project in projects:
-        logo_url = project["logo_url"]
-        logo_alt = project["logo_alt"]
+        logo_url = escape(project["logo_url"], quote=True)
+        logo_alt = escape(project["logo_alt"], quote=True)
         cell = f'<img src="{logo_url}" style="width: 50px"  alt="{logo_alt}"/>'
         row += f"| {cell} "
 
