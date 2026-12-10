@@ -245,7 +245,7 @@
       "authentication_providers": "-"
     },
     {
-      "name": "Grimmory (fork of Booklore)",
+      "name": "Grimmory",
       "repo": "grimmory-tools/grimmory",
       "branch": "develop",
       "docker_custom": "grimmory/grimmory",

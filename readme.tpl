@@ -40,6 +40,23 @@ This project aims to track and compare the feature set between the many differen
 - BookOrbit server is AGPL and free, but the official iOS/Android apps are closed source and sell a Premium tier: [App Store](https://apps.apple.com/us/app/bookorbit-the-official-app/id6811807346).
 - BookOrbit entry was submitted and self-scored by its own developer: [PR 2](https://github.com/webysther/foss_book_libraries/pull/2).
 
+> [!NOTE]
+> **How Grimmory was born.** Grimmory is a community fork of BookLore, created after a controversy in March 2026:
+>
+> - In early 2026 the BookLore solo developer started merging AI-generated pull requests of around 20,000 lines at a time,
+>   and downplayed the quality concerns raised by the community. Contributors reported their pull requests being dismissed and
+>   the same features then implemented by the developer, critics being banned from Discord and blocked on GitHub, a hint at
+>   retroactively changing the license, and plans for a paid client with features removed from the free version:
+>   [XDA](https://www.xda-developers.com/single-maintainer-open-source-ticking-time-bomb/),
+>   [Reddit PSA](https://www.reddit.com/r/selfhosted/comments/1rs275q/psa_think_hard_before_you_deploy_booklore/).
+> - After a viral Reddit post, the developer answered with hostility and took down the GitHub repository, the website and the Discord,
+>   without a deprecation notice or migration guide: [DB Tech Reviews](https://dbtechreviews.com/2026/04/13/before-you-trust-another-selfhosted-app-read-this/).
+> - Former contributors forked the AGPL code as [Grimmory](https://github.com/grimmory-tools/grimmory) (repository created on March 12, 2026),
+>   a drop-in replacement maintained by several contributors with telemetry removed.
+> - BookLore came back to GitHub about a month later, but part of the community had already moved on:
+>   [Kuzma Fesenko](https://kuzmafesenko.com/post/why-i-moved-from-booklore-to-grimmory/).
+>   The same developer later launched BookOrbit (see below).
+
 > [!CAUTION]
 > **BookOrbit transparency concerns.** Verified from public sources:
 >

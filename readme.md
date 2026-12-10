@@ -23,8 +23,8 @@ This project aims to track and compare the feature set between the many differen
 > [!TIP]
 > Hover over emoji for additional information (🔗 link to related issue, 🔑 demo credentials, etc)
 
-| Feature | [Calibre](https://github.com/kovidgoyal/calibre) | [Calibre Web](https://github.com/janeczku/calibre-web) | [Komga](https://github.com/gotson/komga) | [Kavita](https://github.com/Kareadita/Kavita) | [Stump](https://github.com/stumpapp/stump) | [Calibre Web Automated](https://github.com/crocodilestick/Calibre-Web-Automated) | [Grimmory (fork of Booklore)](https://github.com/grimmory-tools/grimmory) | [BookOrbit](https://github.com/bookorbit/bookorbit) |
-| :------- | ------------------------------------------------ | ------------------------------------------------------ | ---------------------------------------- | --------------------------------------------- | ------------------------------------------ | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | --------------------------------------------------- |
+| Feature | [Calibre](https://github.com/kovidgoyal/calibre) | [Calibre Web](https://github.com/janeczku/calibre-web) | [Komga](https://github.com/gotson/komga) | [Kavita](https://github.com/Kareadita/Kavita) | [Stump](https://github.com/stumpapp/stump) | [Calibre Web Automated](https://github.com/crocodilestick/Calibre-Web-Automated) | [Grimmory](https://github.com/grimmory-tools/grimmory) | [BookOrbit](https://github.com/bookorbit/bookorbit) |
+| :------- | ------------------------------------------------ | ------------------------------------------------------ | ---------------------------------------- | --------------------------------------------- | ------------------------------------------ | -------------------------------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------- |
 | Logo | <img src="https://raw.githubusercontent.com/kovidgoyal/calibre/master/resources/images/lt.png" style="width: 50px"  alt="Calibre Logo"/> | <img src="https://raw.githubusercontent.com/janeczku/calibre-web/master/cps/static/icon.png" style="width: 50px"  alt="Calibre Web Logo"/> | <img src="https://komga.org/img/logo.svg" style="width: 50px"  alt="Komga Logo"/> | <img src="https://raw.githubusercontent.com/Kareadita/Kavita/develop/Logo/kavita.svg" style="width: 50px"  alt="Kavita Logo"/> | <img src="https://raw.githubusercontent.com/stumpapp/stump/main/.github/images/stump-logo--circle.png" style="width: 50px"  alt="Stump Logo"/> | <img src="https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/main/README_images/cwa-logo-round-dark.png" style="width: 50px"  alt="Calibre Web Automated Logo"/> | <img src="https://raw.githubusercontent.com/grimmory-tools/grimmory/develop/assets/logo.svg" style="width: 50px"  alt="Grimmory Logo"/> | <img src="https://raw.githubusercontent.com/bookorbit/bookorbit/main/client/public/pwa-icon-source.svg" style="width: 50px"  alt="BookOrbit Logo"/> |
 | [Github Stars](features.md#github-stars) | ![?](https://img.shields.io/github/stars/kovidgoyal/calibre?label=%20) | ![?](https://img.shields.io/github/stars/janeczku/calibre-web?label=%20) | ![?](https://img.shields.io/github/stars/gotson/komga?label=%20) | ![?](https://img.shields.io/github/stars/Kareadita/Kavita?label=%20) | ![?](https://img.shields.io/github/stars/stumpapp/stump?label=%20) | ![?](https://img.shields.io/github/stars/crocodilestick/Calibre-Web-Automated?label=%20) | ![?](https://img.shields.io/github/stars/grimmory-tools/grimmory?label=%20) | ![?](https://img.shields.io/github/stars/bookorbit/bookorbit?label=%20) |
 | [Docker Hub Pulls](features.md#docker-hub-pulls) | ![?](https://img.shields.io/docker/pulls/linuxserver/calibre?label=%20) | ![?](https://img.shields.io/docker/pulls/linuxserver/calibre-web?label=%20) | ![?](https://img.shields.io/docker/pulls/gotson/komga?label=%20) | ![?](https://img.shields.io/docker/pulls/jvmilazz0/kavita?label=%20) | ![?](https://img.shields.io/docker/pulls/aaronleopold/stump?label=%20) | ![?](https://img.shields.io/docker/pulls/crocodilestick/calibre-web-automated?label=%20) | ![?](https://img.shields.io/docker/pulls/grimmory/grimmory?label=%20) | ❌ |
@@ -70,6 +70,23 @@ This project aims to track and compare the feature set between the many differen
 - Stump mobile app is still in beta and is planned as a one-time purchase: [Mobile FAQ](https://www.stumpapp.dev/docs/apps/mobile/faq).
 - BookOrbit server is AGPL and free, but the official iOS/Android apps are closed source and sell a Premium tier: [App Store](https://apps.apple.com/us/app/bookorbit-the-official-app/id6811807346).
 - BookOrbit entry was submitted and self-scored by its own developer: [PR 2](https://github.com/webysther/foss_book_libraries/pull/2).
+
+> [!NOTE]
+> **How Grimmory was born.** Grimmory is a community fork of BookLore, created after a controversy in March 2026:
+>
+> - In early 2026 the BookLore solo developer started merging AI-generated pull requests of around 20,000 lines at a time,
+>   and downplayed the quality concerns raised by the community. Contributors reported their pull requests being dismissed and
+>   the same features then implemented by the developer, critics being banned from Discord and blocked on GitHub, a hint at
+>   retroactively changing the license, and plans for a paid client with features removed from the free version:
+>   [XDA](https://www.xda-developers.com/single-maintainer-open-source-ticking-time-bomb/),
+>   [Reddit PSA](https://www.reddit.com/r/selfhosted/comments/1rs275q/psa_think_hard_before_you_deploy_booklore/).
+> - After a viral Reddit post, the developer answered with hostility and took down the GitHub repository, the website and the Discord,
+>   without a deprecation notice or migration guide: [DB Tech Reviews](https://dbtechreviews.com/2026/04/13/before-you-trust-another-selfhosted-app-read-this/).
+> - Former contributors forked the AGPL code as [Grimmory](https://github.com/grimmory-tools/grimmory) (repository created on March 12, 2026),
+>   a drop-in replacement maintained by several contributors with telemetry removed.
+> - BookLore came back to GitHub about a month later, but part of the community had already moved on:
+>   [Kuzma Fesenko](https://kuzmafesenko.com/post/why-i-moved-from-booklore-to-grimmory/).
+>   The same developer later launched BookOrbit (see below).
 
 > [!CAUTION]
 > **BookOrbit transparency concerns.** Verified from public sources:
